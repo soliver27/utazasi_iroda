@@ -1,0 +1,127 @@
+body {
+    background-image: url(kepek/croatia.jpg);
+    font-family: 'Arial', sans-serif;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0;
+    display: grid; 
+}
+
+main {
+    display: grid;
+    width: 90%;
+    max-width: 1200px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    grid-template-columns: 250px 1fr;
+    grid-template-areas: 
+        "h h"
+        "n n"
+        "as ar";
+    gap: 0;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header {
+    grid-area: h;
+    background-color: cadetblue;
+    text-align: center;
+    color: bisque;
+    padding: 20px;
+    border-radius: 15px 15px 0px 0px;
+}
+
+nav {
+    grid-area: n;
+    background-color: darkcyan;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+    border-radius: 0px 0px 15px 15px;
+}
+
+aside {
+    grid-area: as;
+    background-color: white;
+    padding: 20px;
+    border-radius:15px;
+    margin: 20px 10px 20px 0;
+}
+
+article {
+    grid-area: ar;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    margin: 20px 0 20px 0;
+}
+
+article h3{
+    background-color:lightgray ;
+    color: cadetblue;
+    border-radius: 5px;
+    padding: 8px;
+    max-width: 600px;
+
+}
+
+
+article img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+aside img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+aside h3{
+    background-color:lightgray ;
+    color: cadetblue;
+    border-radius: 5px;
+    padding: 8px;
+    text-align: center;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+@media screen and (max-width:850px){
+    main{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "h"
+            "n"
+            "as"
+            "ar"
+        ;
+        max-width: 100%;
+    }
+    nav{
+        grid-template-columns:1fr ;
+        gap: 5px;
+        text-align: center;
+        padding: 15px 0px;
+    }
+    nav a{
+        margin: auto;
+        padding: 10px;
+        display: block;
+    }
+    aside{
+        border-radius: none;
+        border-bottom: 1px solid white;
+    }
+}
